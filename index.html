@@ -62,7 +62,7 @@ section{padding:clamp(72px,10vw,144px) 0}
 .apps p{color:var(--mist);max-width:60ch}
 .apps .links{display:flex;gap:20px;white-space:nowrap}
 .apps .links a:first-child{color:var(--brass);font-weight:600}
-.autos{display:grid;grid-template-columns:repeat(3,1fr);gap:32px;margin-top:64px;padding:40px;background:var(--ink2);border-radius:6px}
+.autos{display:grid;grid-template-columns:repeat(2,1fr);gap:32px;margin-top:64px;padding:40px;background:var(--ink2);border-radius:6px}
 .autos h3{font-size:24px;margin-bottom:10px}.autos p{font-size:15px;color:var(--mist)}
 /* experience */
 .job{display:grid;grid-template-columns:.8fr 2fr;gap:24px;padding:34px 0;border-top:1px solid var(--mist)}
@@ -109,13 +109,10 @@ footer h2{font-size:clamp(44px,7vw,92px);font-weight:300;max-width:13ch}
 <div class="btns"><a class="btn" href="#work">See my work</a><a class="btn ghost" href="#contact">Get in touch</a></div>
 </div>
 <div class="matcher">
-<h3>Try the matching rule</h3>
-<p>Only exact, unambiguous payments post. The rest wait for review. Sample data.</p>
-<div class="row" data-s="ok" data-m="Posted to invoice INV-1041"><span>Payment from Maple Dental</span><span>$1,240.00</span><span class="status">Not yet checked</span></div>
-<div class="row" data-s="hold" data-m="Held: $40.00 short of invoice INV-1042"><span>Payment from Rideau Movers</span><span>$860.00</span><span class="status">Not yet checked</span></div>
-<div class="row" data-s="hold" data-m="Held: two open invoices for this amount"><span>Payment from Kanata Print Co.</span><span>$515.00</span><span class="status">Not yet checked</span></div>
-<div class="row" data-s="ok" data-m="Posted to invoice INV-1047"><span>Payment from Glebe Studio</span><span>$2,075.50</span><span class="status">Not yet checked</span></div>
-<button type="button" id="run">Run the match</button>
+<h3>Where I've worked</h3>
+<div class="row"><span>BMO</span><span>2024 to 2026</span><span class="status">Personal Banker and Personal Banking Associate</span></div>
+<div class="row"><span>Deutsche Bank</span><span>2020 to 2022</span><span class="status">Financial analysis and payment operations</span></div>
+<div class="row"><span>Lenskart.com</span><span>2019 to 2020</span><span class="status">Accounts payable and receivable</span></div>
 </div>
 </div>
 <div class="record"><ul class="wrap"><li>FMVA®</li><li>CBCA®</li><li>FPAP™</li><li>MBA, Finance and Marketing</li><li>Canadian Investment Funds Course</li></ul></div>
@@ -139,7 +136,6 @@ footer h2{font-size:clamp(44px,7vw,92px);font-weight:300;max-width:13ch}
 <li><h3>Credit Risk Analyzer</h3><p>Reviews a borrower's income and debts, estimates default risk and drafts a credit summary.</p><div class="links"><a href="https://credit-risk-analyzer-my8q.vercel.app">Open app</a><a href="https://github.com/kartikjoshi0999-ops/credit-risk-analyzer">Code</a></div></li>
 </ul>
 <div class="autos">
-<div><h3>Payment-to-invoice matching</h3><p>An n8n demo on synthetic data. It posts exact matches and queues the rest with a reason.</p></div>
 <div><h3>Daily listing monitor</h3><p>An n8n workflow that collects a public page, removes duplicates, saves a CSV and emails a digest.</p></div>
 <div><h3>Outreach duplicate guard</h3><p>A Python check of the contact log so nobody is approached twice.</p></div>
 </div>
@@ -195,15 +191,5 @@ footer h2{font-size:clamp(44px,7vw,92px);font-weight:300;max-width:13ch}
 <div class="btns"><a class="btn" href="https://www.linkedin.com/in/kartikjoshi09">LinkedIn</a><a class="btn ghost" href="https://github.com/kartikjoshi0999-ops">GitHub</a></div>
 <div class="fine"><span>Ottawa, Ontario. English, Hindi, Punjabi, Gujarati.</span><span>References available on request.</span><span>© 2026 Kartik Joshi</span></div>
 </div></footer>
-<script>
-document.getElementById('run').addEventListener('click',function(){
-  var rows=[].slice.call(document.querySelectorAll('.row')),done=this.dataset.done,btn=this,
-      step=matchMedia('(prefers-reduced-motion: reduce)').matches?0:350;
-  if(done){rows.forEach(function(r){r.className='row';r.querySelector('.status').textContent='Not yet checked'});delete btn.dataset.done;btn.textContent='Run the match';return}
-  btn.disabled=true;
-  rows.forEach(function(r,i){setTimeout(function(){r.classList.add(r.dataset.s);r.querySelector('.status').textContent=r.dataset.m;
-    if(i===rows.length-1){btn.disabled=false;btn.dataset.done=1;btn.textContent='Reset'}},step*i)});
-});
-</script>
 </body>
 </html>
