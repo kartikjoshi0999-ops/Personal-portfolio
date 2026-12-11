@@ -29,7 +29,7 @@ nav ul{display:flex;gap:30px;list-style:none;font-size:15px}
 nav ul a{text-decoration:none;color:var(--mist)} nav ul a:hover{color:var(--white)}
 .dark{background:var(--ink);color:var(--porcelain)}
 .hero{display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(32px,5vw,80px);align-items:center;padding-top:clamp(56px,8vw,112px);padding-bottom:clamp(64px,8vw,120px)}
-h1{font-size:clamp(46px,6.4vw,88px);font-weight:300}
+h1{font-size:clamp(44px,5.6vw,76px);font-weight:300}
 .lede{max-width:52ch;color:var(--mist);margin:28px 0 36px;font-size:19px}
 .btns{display:flex;flex-wrap:wrap;gap:14px;align-items:center}
 .btn{display:inline-block;padding:14px 24px;border-radius:3px;background:var(--brass);color:var(--ink);font-weight:600;text-decoration:none;border:1px solid var(--brass)}
@@ -92,6 +92,16 @@ footer h2{font-size:clamp(44px,7vw,92px);font-weight:300;max-width:13ch}
 .fine{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;border-top:1px solid #2b4a54;padding-top:28px;margin-top:48px;color:var(--mist);font-size:15px}
 @media(max-width:920px){.hero,.head,.about,.apps li,.autos,.job,.cols,.degrees,.certs{grid-template-columns:1fr}.apps li,.job{gap:12px}.autos{padding:28px}nav ul li:not(:last-child){display:none}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+
+.hero>div{min-width:0}.matcher{border:1px solid #d9e2df;box-shadow:0 24px 65px -35px #0008;padding:32px}
+.matcher h3{font-size:30px;margin-bottom:24px}.row{padding:18px 0}.row span:first-child{font-weight:600}.row span:nth-child(2){font-size:13px;color:var(--slate)}
+.record ul{font-family:var(--sans);font-size:14px;font-weight:500;letter-spacing:.02em}
+.apps li{grid-template-columns:minmax(0,1fr) minmax(0,1.5fr) auto;padding:36px 0}.apps h3{font-size:30px}.apps p{font-size:16px}
+section{padding:clamp(64px,8vw,112px) 0}.head{margin-bottom:40px}
+.roles{max-width:65ch;color:var(--mist);margin-top:30px}
+nav ul{gap:24px}details{padding:24px 0;border-top:1px solid var(--mist)}summary{cursor:pointer;font-weight:600}details ul{padding:18px 0 0 22px;color:var(--slate)}
+@media(max-width:920px){.apps li{grid-template-columns:1fr}.hero{gap:40px}nav{height:auto;min-height:68px;flex-wrap:wrap;padding-top:18px;padding-bottom:18px}nav ul{gap:16px;flex-wrap:wrap;font-size:13px}nav ul li:not(:last-child){display:list-item}.matcher{padding:24px}}
+@media(max-width:480px){nav{gap:12px}.hero{padding-top:48px}h1{font-size:48px}.lede{font-size:17px}.row{gap:6px 12px}.degree{padding:28px}.certs{margin:32px 0}}
 </style>
 </head>
 <body>
@@ -104,8 +114,8 @@ footer h2{font-size:clamp(44px,7vw,92px);font-weight:300;max-width:13ch}
 <div class="dark">
 <div class="wrap hero">
 <div>
-<h1>Finance that reconciles. Tools that do the repetitive part.</h1>
-<p class="lede">I'm Kartik, a finance professional in Ottawa with banking experience at BMO and Deutsche Bank. I build finance apps and automations with AI tools, test them, and send anything uncertain to a person.</p>
+<h1>Finance, banking<br>and practical<br>digital tools.</h1>
+<p class="lede">I’m Kartik Joshi, an Ottawa-based finance and banking operations professional. My experience spans client service, payments, reconciliation, and accounting. I also build Excel reports and finance app prototypes.</p>
 <div class="btns"><a class="btn" href="#work">See my work</a><a class="btn ghost" href="#contact">Get in touch</a></div>
 </div>
 <div class="matcher">
@@ -122,23 +132,19 @@ footer h2{font-size:clamp(44px,7vw,92px);font-weight:300;max-width:13ch}
 <h2>About</h2>
 <div>
 <p class="big">My background is bookkeeping, payables and receivables, bank reconciliation, payment exceptions and Canadian retail banking.</p>
-<p>I like finding why two numbers disagree, writing down the control that prevents it, and building a small tool for the steps that repeat. I'm open to finance, FP&amp;A, accounting, banking operations and AI-in-finance roles.</p>
+<p>I investigate discrepancies, maintain clear records, and help clients and colleagues resolve financial questions. Alongside my professional experience, I use Excel and AI-assisted development to explore better ways to organize and present financial information.</p>
 </div>
 </div></section>
 
 <section class="dark" id="work"><div class="wrap">
-<div class="head"><h2>Finance apps you can open</h2><p>Five working projects I built and deployed. They are personal projects, not tools used by my employers.</p></div>
+<div class="head"><h2>Selected projects</h2><p>Independent portfolio demonstrations exploring financial planning, analysis, and operations.</p></div>
 <ul class="apps">
-<li><h3>FinPulse</h3><p>Forecasting and scenario planning for FP&amp;A, with DCF valuation, Monte Carlo simulation and AI question answering.</p><div class="links"><a href="https://finpulse-eight.vercel.app">Open app</a><a href="https://github.com/kartikjoshi0999-ops/finpulse">Code</a></div></li>
-<li><h3>Portfolio Rebalancer</h3><p>Compares holdings with target weights, shows the drift and suggests the trades that close it.</p><div class="links"><a href="https://portfolio-rebalancer-beta.vercel.app">Open app</a><a href="https://github.com/kartikjoshi0999-ops/portfolio-rebalancer">Code</a></div></li>
-<li><h3>AML Transaction Monitor</h3><p>Flags suspicious transactions with rule-based risk scoring and keeps review notes.</p><div class="links"><a href="https://aml-transaction-monitor.vercel.app">Open app</a><a href="https://github.com/kartikjoshi0999-ops/AML-Transaction-Monitor">Code</a></div></li>
-<li><h3>FP&amp;A Budget Simulator</h3><p>Department budgets, actual against budget variance, and what-if scenarios.</p><div class="links"><a href="https://fpa-budget-simulator.vercel.app">Open app</a><a href="https://github.com/kartikjoshi0999-ops/fpa-budget-simulator">Code</a></div></li>
-<li><h3>Credit Risk Analyzer</h3><p>Reviews a borrower's income and debts, estimates default risk and drafts a credit summary.</p><div class="links"><a href="https://credit-risk-analyzer-my8q.vercel.app">Open app</a><a href="https://github.com/kartikjoshi0999-ops/credit-risk-analyzer">Code</a></div></li>
+<li><h3>FinPulse</h3><p>A finance dashboard for exploring forecasting, valuation, market charts, and scenario analysis.</p><div class="links"><a href="https://finpulse-eight.vercel.app">View demo ↗</a><a href="https://github.com/kartikjoshi0999-ops/finpulse">Code</a></div></li>
+<li><h3>Portfolio Rebalancer</h3><p>A simulator comparing current holdings with target allocations to illustrate portfolio drift.</p><div class="links"><a href="https://portfolio-rebalancer-beta.vercel.app">View demo ↗</a><a href="https://github.com/kartikjoshi0999-ops/portfolio-rebalancer">Code</a></div></li>
+<li><h3>AML Transaction Monitor</h3><p>A demonstration of transaction review, rule-based flags, and case notes.</p><div class="links"><a href="https://aml-transaction-monitor.vercel.app">View demo ↗</a><a href="https://github.com/kartikjoshi0999-ops/AML-Transaction-Monitor">Code</a></div></li>
+<li><h3>FP&amp;A Budget Simulator</h3><p>Department budgets, actual against budget variance, and what-if scenarios.</p><div class="links"><a href="https://fpa-budget-simulator.vercel.app">View demo ↗</a><a href="https://github.com/kartikjoshi0999-ops/fpa-budget-simulator">Code</a></div></li>
+<li><h3>Credit Risk Analyzer</h3><p>A prototype for exploring borrower information, financial ratios, and credit assessment concepts.</p><div class="links"><a href="https://credit-risk-analyzer-my8q.vercel.app">View demo ↗</a><a href="https://github.com/kartikjoshi0999-ops/credit-risk-analyzer">Code</a></div></li>
 </ul>
-<div class="autos">
-<div><h3>Daily listing monitor</h3><p>An n8n workflow that collects a public page, removes duplicates, saves a CSV and emails a digest.</p></div>
-<div><h3>Outreach duplicate guard</h3><p>A Python check of the contact log so nobody is approached twice.</p></div>
-</div>
 </div></section>
 
 <section id="experience"><div class="wrap">
@@ -170,8 +176,8 @@ footer h2{font-size:clamp(44px,7vw,92px);font-weight:300;max-width:13ch}
 <section id="credentials"><div class="wrap">
 <div class="head"><h2>Education and certifications</h2><p>Degree equivalencies are from my World Education Services assessment, June 2023.</p></div>
 <div class="degrees">
-<div class="degree"><h3>MBA</h3><p>Finance and Marketing<br>R. A. Podar Institute of Management, Jaipur, 2017 to 2019</p><p class="wes">WES: Canadian Master's degree equivalent</p></div>
-<div class="degree"><h3>BBA</h3><p>Finance and Marketing<br>S.S. Jain Subodh P.G. College, University of Rajasthan, 2014 to 2017</p><p class="wes">WES: Canadian four-year Bachelor's degree equivalent</p></div>
+<div class="degree"><h3>MBA</h3><p>Finance and Marketing<br>R. A. Podar Institute of Management, Jaipur, 2017 to 2019</p><p class="wes">WES Canadian equivalency: master’s degree</p></div>
+<div class="degree"><h3>BBA</h3><p>Finance and Marketing<br>S.S. Jain Subodh P.G. College, University of Rajasthan, 2014 to 2017</p><p class="wes">WES Canadian equivalency: four-year bachelor’s degree</p></div>
 </div>
 <p><strong>Graduate certificates, St. Lawrence College:</strong> Project Management (2023) and Supply Chain Management (2022 to 2023).</p>
 <div class="certs">
@@ -186,10 +192,10 @@ footer h2{font-size:clamp(44px,7vw,92px);font-weight:300;max-width:13ch}
 </main>
 
 <footer class="dark" id="contact"><div class="wrap">
-<h2>Hiring for finance or operations?</h2>
+<h2>Let’s connect.</h2>
 <a class="mail" href="mailto:kartikjoshi0999@gmail.com">kartikjoshi0999@gmail.com</a>
 <div class="btns"><a class="btn" href="https://www.linkedin.com/in/kartikjoshi09">LinkedIn</a><a class="btn ghost" href="https://github.com/kartikjoshi0999-ops">GitHub</a></div>
-<div class="fine"><span>Ottawa, Ontario. English, Hindi, Punjabi, Gujarati.</span><span>References available on request.</span><span>© 2026 Kartik Joshi</span></div>
+<p class="roles">Open to opportunities in finance operations, accounting, banking, reporting, and client service.</p><div class="fine"><span>Ottawa, Ontario. English, Hindi, Punjabi, Gujarati.</span><span>References available on request.</span><span>© 2026 Kartik Joshi</span></div>
 </div></footer>
 </body>
 </html>
