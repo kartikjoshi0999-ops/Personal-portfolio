@@ -1,72 +1,209 @@
 <!doctype html>
 <html lang="en">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#111615">
-  <meta name="description" content="Kartik Joshi is an Ottawa-based finance and banking operations professional with experience in client service, payments, reconciliation, and practical digital tools.">
-  <meta property="og:title" content="Kartik Joshi — Finance, Banking & Digital Work">
-  <meta property="og:description" content="Banking operations, financial analysis and useful digital tools.">
-  <meta property="og:type" content="website">
-  <title>Kartik Joshi — Finance, Banking & Digital Work</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-  <style>
-    :root{--ink:#17221e;--muted:#5d6963;--paper:#f7f5ef;--white:#fffefa;--line:#d9dfd5;--forest:#174536;--lime:#d8eb9c;--gold:#c6a46a}
-    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.6 'DM Sans',sans-serif}a{color:inherit}button{font:inherit}.wrap{max-width:1240px;margin:auto;padding:0 32px}
-    .skip{position:absolute;left:-9999px;top:10px;background:#fff;padding:10px;z-index:30}.skip:focus{left:10px}
-    header{position:sticky;top:0;z-index:20;background:rgba(247,245,239,.94);backdrop-filter:blur(16px);border-bottom:1px solid var(--line)}.nav{min-height:76px;display:flex;align-items:center;justify-content:space-between;gap:30px}.brand{text-decoration:none;font:800 19px 'Manrope',sans-serif;letter-spacing:-.04em}.brand span{display:inline-grid;place-items:center;width:35px;height:35px;margin-right:10px;background:var(--forest);border-radius:10px;color:var(--lime);font-size:15px}.links{display:flex;gap:28px;align-items:center}.links a{text-decoration:none;font-size:13px;font-weight:700;color:#44524a}.links a:hover{color:var(--forest)}.nav-cta{padding:10px 16px;border-radius:7px;background:var(--forest);color:#fff!important}.menu{display:none;border:1px solid var(--line);background:transparent;border-radius:7px;padding:8px 12px}
-    .eyebrow{font:700 11px 'Manrope',sans-serif;text-transform:uppercase;letter-spacing:.19em;color:#597665}.hero{padding:95px 0 90px;background:var(--forest);color:#f9fcf3;position:relative;overflow:hidden}.hero:after{content:'';position:absolute;width:600px;height:600px;right:-220px;top:-120px;border:1px solid rgba(255,255,255,.13);border-radius:50%;box-shadow:0 0 0 85px rgba(255,255,255,.035),0 0 0 170px rgba(255,255,255,.025);pointer-events:none}.hero .eyebrow{color:var(--lime)}.hero-grid{display:grid;grid-template-columns:1.15fr .65fr;gap:80px;align-items:end;position:relative;z-index:1}.hero h1{font:800 clamp(52px,7.5vw,104px)/.99 'Manrope',sans-serif;letter-spacing:-.075em;margin:21px 0 28px;max-width:850px}.hero h1 em{font-style:normal;color:var(--lime)}.hero-lead{font-size:19px;max-width:690px;color:#d4e0d5;margin:0 0 32px}.actions{display:flex;gap:12px;flex-wrap:wrap}.button{display:inline-flex;align-items:center;justify-content:center;gap:12px;text-decoration:none;padding:13px 20px;border-radius:7px;font-size:13px;font-weight:700;transition:transform .2s,background .2s}.button:hover{transform:translateY(-2px)}.primary{background:var(--lime);color:#18271e}.secondary{border:1px solid #789a84;color:#fff}.hero-card{border:1px solid #638673;background:rgba(255,255,255,.055);border-radius:14px;padding:27px;max-width:320px;justify-self:end}.hero-card .eyebrow{margin-bottom:18px}.hero-card p{font:600 23px/1.4 'Manrope',sans-serif;letter-spacing:-.03em;margin:0 0 22px}.hero-card small{color:#b7cbbc;font-size:12px}
-    section{scroll-margin-top:90px}.section{padding:92px 0}.section-head{display:flex;justify-content:space-between;gap:30px;align-items:end;margin-bottom:34px}.section h2{font:800 clamp(32px,4vw,52px)/1.1 'Manrope',sans-serif;letter-spacing:-.055em;margin:10px 0 0;max-width:760px}.section-intro{max-width:390px;color:var(--muted);font-size:14px;margin:0}.proof{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--line);border:1px solid var(--line);border-radius:12px;overflow:hidden;margin-top:-34px;position:relative;z-index:2}.proof div{background:var(--white);padding:25px 29px}.proof strong{display:block;font:700 18px 'Manrope',sans-serif}.proof span{font-size:13px;color:var(--muted)}
-    .project-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}.project{background:var(--white);border:1px solid var(--line);border-radius:13px;padding:29px;display:flex;flex-direction:column;min-height:300px;transition:transform .2s,border-color .2s}.project:hover{transform:translateY(-3px);border-color:#90aa94}.project:first-child{grid-column:span 2;background:#e7eddf;min-height:260px}.project-top{display:flex;justify-content:space-between;align-items:center}.project-num{font:700 12px 'Manrope',sans-serif;color:#6a796e}.status{font-size:11px;color:#245d40;background:#d9e9d6;padding:5px 9px;border-radius:20px}.project h3{font:800 25px 'Manrope',sans-serif;letter-spacing:-.045em;margin:32px 0 9px}.project p{font-size:14px;color:#536159;max-width:600px;margin:0 0 23px}.project a{font-weight:700;font-size:13px;text-decoration:none;margin-top:auto;color:var(--forest)}.project a:hover{text-decoration:underline}
-    .experience{background:#ebeee6}.timeline{border-top:1px solid #cbd5ca}.role{display:grid;grid-template-columns:200px 1fr 140px;gap:30px;padding:25px 0;border-bottom:1px solid #cbd5ca}.role time{font-size:12px;color:#566b5d;font-weight:700}.role h3{font:800 19px 'Manrope',sans-serif;letter-spacing:-.035em;margin:0}.role .company{font-size:13px;color:#42634d;font-weight:700;margin:3px 0 7px}.role p{font-size:13px;color:var(--muted);max-width:700px;margin:0}.role .place{text-align:right;color:#69776e;font-size:12px}.note{font-size:12px;color:var(--muted);margin-top:17px}
-    .capabilities{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.cap{border:1px solid var(--line);background:var(--white);border-radius:12px;padding:27px}.cap .icon{width:34px;height:34px;border-radius:8px;background:#e2e9d6;display:grid;place-items:center;color:var(--forest);font-weight:800}.cap h3{font:800 17px 'Manrope',sans-serif;letter-spacing:-.03em;margin:24px 0 9px}.cap p{font-size:13px;color:var(--muted);margin:0}.education{background:var(--white)}.edu-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:15px}.edu{border:1px solid var(--line);border-radius:10px;padding:23px}.edu small{color:#63806d;text-transform:uppercase;font-weight:700;letter-spacing:.12em;font-size:10px}.edu h3{font:800 18px 'Manrope',sans-serif;margin:8px 0 4px}.edu p{font-size:13px;color:var(--muted);margin:0}.certs{margin-top:28px;padding:22px 25px;background:#eff2e9;border-radius:10px;font-size:13px}.certs strong{display:block;margin-bottom:4px;font:800 15px 'Manrope',sans-serif}.contact{background:#142f25;color:#f5f8f1;padding:90px 0}.contact-grid{display:flex;justify-content:space-between;align-items:end;gap:35px}.contact h2{font:800 clamp(38px,5vw,66px)/1.08 'Manrope',sans-serif;letter-spacing:-.06em;max-width:730px;margin:14px 0}.contact p{color:#c4d4c7;max-width:550px}.contact .eyebrow{color:var(--lime)}footer{background:#10251d;color:#b5c7b8;padding:27px 0;font-size:12px}.foot{display:flex;justify-content:space-between;gap:20px}.foot a{margin-left:20px;text-decoration:none}footer a:hover{text-decoration:underline}:focus-visible{outline:3px solid #adca72;outline-offset:4px}
-    @media(max-width:1100px){.hero-grid{grid-template-columns:1fr;gap:38px}.hero-card{justify-self:start;max-width:520px}.role{grid-template-columns:140px 1fr}.role .place{display:none}.capabilities{grid-template-columns:repeat(2,1fr)}}@media(max-width:1100px){.wrap{padding:0 20px}.nav{min-height:66px}.menu{display:block}.links{display:none;position:absolute;top:65px;left:0;right:0;background:var(--paper);padding:20px;flex-direction:column;align-items:stretch;gap:0;border-bottom:1px solid var(--line)}.links.open{display:flex}.links a{padding:10px 0}.links .nav-cta{text-align:center;margin-top:8px}.hero{padding:72px 0 75px}.hero h1{font-size:clamp(48px,12vw,70px)}.hero-lead{font-size:16px}.hero-card{padding:22px}.proof{grid-template-columns:1fr;margin-top:0;border-radius:0}.proof div{padding:16px 20px}.section{padding:65px 0}.section-head{display:block}.section-intro{margin-top:17px}.project-grid,.edu-grid,.capabilities{grid-template-columns:1fr}.project:first-child{grid-column:auto}.project{min-height:255px}.role{grid-template-columns:1fr;gap:5px}.role h3{margin-top:4px}.contact-grid{display:block}.contact .button{margin-top:20px}.foot{display:block}.foot a{display:inline-block;margin:12px 18px 0 0}}@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{transition:none!important;animation:none!important}}
-  </style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Kartik Joshi | Finance and AI automation, Ottawa</title>
+<meta name="description" content="Finance professional in Ottawa. FMVA, CBCA, FPAP. Deutsche Bank and BMO experience, plus finance apps and automations.">
+<meta property="og:title" content="Kartik Joshi | Finance and AI automation">
+<meta property="og:description" content="Banking, reconciliation and the tools that make them faster.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='6' fill='%230d262e'/><text x='16' y='22' font-size='16' font-family='Georgia' text-anchor='middle' fill='%23d3ad62'>KJ</text></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,300;6..72,400;6..72,500&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#0d262e;--ink2:#14343e;--porcelain:#eef1ef;--white:#fbfcfb;--mist:#c5d1ce;--slate:#4c6269;--brass:#d3ad62;--brass-deep:#7c5c17;
+--serif:Newsreader,Georgia,serif;--sans:"Instrument Sans",system-ui,sans-serif;--pad:clamp(20px,5vw,72px)}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{font:400 17px/1.6 var(--sans);background:var(--porcelain);color:var(--ink);-webkit-font-smoothing:antialiased}
+a{color:inherit;text-underline-offset:4px;text-decoration-thickness:1px}
+:focus-visible{outline:2px solid var(--brass);outline-offset:3px}
+.wrap{max-width:1240px;margin:0 auto;padding:0 var(--pad)}
+h1,h2,h3{font-family:var(--serif);font-weight:400;line-height:1.08;letter-spacing:-.015em}
+h2{font-size:clamp(36px,5vw,62px)}
+header{position:sticky;top:0;z-index:5;background:var(--ink);color:var(--porcelain)}
+nav{display:flex;align-items:center;justify-content:space-between;gap:20px;height:68px}
+.name{font:500 22px var(--serif);text-decoration:none;white-space:nowrap}
+nav ul{display:flex;gap:30px;list-style:none;font-size:15px}
+nav ul a{text-decoration:none;color:var(--mist)} nav ul a:hover{color:var(--white)}
+.dark{background:var(--ink);color:var(--porcelain)}
+.hero{display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(32px,5vw,80px);align-items:center;padding-top:clamp(56px,8vw,112px);padding-bottom:clamp(64px,8vw,120px)}
+h1{font-size:clamp(46px,6.4vw,88px);font-weight:300}
+.lede{max-width:52ch;color:var(--mist);margin:28px 0 36px;font-size:19px}
+.btns{display:flex;flex-wrap:wrap;gap:14px;align-items:center}
+.btn{display:inline-block;padding:14px 24px;border-radius:3px;background:var(--brass);color:var(--ink);font-weight:600;text-decoration:none;border:1px solid var(--brass)}
+.btn.ghost{background:none;color:var(--porcelain);border-color:#52707a}
+.btn:hover{filter:brightness(1.08)}
+/* matcher */
+.matcher{background:var(--white);color:var(--ink);border-radius:6px;padding:26px;box-shadow:0 40px 80px -32px #000a}
+.matcher h3{font-size:26px}
+.matcher>p{font-size:14px;color:var(--slate);margin:6px 0 16px}
+.row{display:grid;grid-template-columns:1fr auto;gap:4px 16px;padding:13px 0;border-top:1px solid var(--mist);font-size:15px;font-variant-numeric:tabular-nums}
+.row span:nth-child(2){text-align:right;font-weight:600}
+.status{grid-column:1/-1;font-size:13.5px;color:var(--slate);min-height:1.6em}
+.row.ok .status{color:#1d6b4f}.row.hold .status{color:var(--brass-deep)}
+.row.ok .status::before{content:"✓ "}.row.hold .status::before{content:"● "}
+.matcher button{margin-top:12px;width:100%;padding:13px;background:var(--ink);color:var(--white);border:0;border-radius:3px;font:600 15px var(--sans);cursor:pointer}
+/* record strip */
+.record{border-top:1px solid #2b4a54}
+.record ul{list-style:none;display:flex;flex-wrap:wrap;justify-content:space-between;gap:18px 40px;padding-top:26px;padding-bottom:26px;font:300 24px var(--serif)}
+section{padding:clamp(72px,10vw,144px) 0}
+.head{display:grid;grid-template-columns:1fr 1fr;gap:32px;align-items:end;margin-bottom:56px}
+.head p{max-width:56ch;color:var(--slate)}
+.dark .head p{color:var(--mist)}
+.about{display:grid;grid-template-columns:.8fr 1.2fr;gap:48px}
+.about .big{font:300 clamp(24px,2.6vw,33px)/1.42 var(--serif)}
+.about .big+p{margin-top:24px;max-width:62ch;color:var(--slate)}
+/* apps */
+.apps{list-style:none}
+.apps li{display:grid;grid-template-columns:1fr 1.5fr auto;gap:24px;align-items:baseline;padding:32px 0;border-top:1px solid #2b4a54}
+.apps h3{font-size:34px}
+.apps p{color:var(--mist);max-width:60ch}
+.apps .links{display:flex;gap:20px;white-space:nowrap}
+.apps .links a:first-child{color:var(--brass);font-weight:600}
+.autos{display:grid;grid-template-columns:repeat(3,1fr);gap:32px;margin-top:64px;padding:40px;background:var(--ink2);border-radius:6px}
+.autos h3{font-size:24px;margin-bottom:10px}.autos p{font-size:15px;color:var(--mist)}
+/* experience */
+.job{display:grid;grid-template-columns:.8fr 2fr;gap:24px;padding:34px 0;border-top:1px solid var(--mist)}
+.when{color:var(--slate);font-variant-numeric:tabular-nums;font-size:15px;padding-top:6px}
+.job h3{font-size:30px}
+.job .org{font-weight:600;margin:6px 0 10px}
+.job p:last-child{max-width:68ch;color:var(--slate)}
+details{border-top:1px solid var(--mist);border-bottom:1px solid var(--mist);padding:22px 0}
+summary{cursor:pointer;font:400 24px var(--serif)}
+details ul{list-style:none;margin-top:16px}
+details li{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;padding:8px 0}
+/* skills, education */
+.cols{display:grid;grid-template-columns:repeat(3,1fr);gap:48px}
+.cols h3{font-size:28px;padding-bottom:14px;margin-bottom:14px;border-bottom:2px solid var(--ink)}
+.cols ul{list-style:none}.cols li{padding:6px 0}
+.white{background:var(--white)}
+.degrees{display:grid;grid-template-columns:1fr 1fr;gap:24px;margin-bottom:24px}
+.degree{background:var(--ink);color:var(--porcelain);border-radius:6px;padding:40px}
+.degree h3{font-size:44px;margin-bottom:10px}
+.degree p{color:var(--mist)}.degree .wes{color:var(--brass);font-weight:600;margin-top:18px}
+.certs{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin:56px 0}
+.cert{border:1px solid var(--brass-deep);border-radius:4px;padding:28px;background:var(--white)}
+.cert strong{display:block;font:400 40px var(--serif);margin-bottom:8px}
+footer{padding:clamp(72px,10vw,140px) 0 40px}
+footer h2{font-size:clamp(44px,7vw,92px);font-weight:300;max-width:13ch}
+.mail{display:inline-block;margin:36px 0;font:400 clamp(22px,3.4vw,40px) var(--serif);color:var(--brass);overflow-wrap:anywhere}
+.fine{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;border-top:1px solid #2b4a54;padding-top:28px;margin-top:48px;color:var(--mist);font-size:15px}
+@media(max-width:920px){.hero,.head,.about,.apps li,.autos,.job,.cols,.degrees,.certs{grid-template-columns:1fr}.apps li,.job{gap:12px}.autos{padding:28px}nav ul li:not(:last-child){display:none}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
 </head>
 <body>
-  <a class="skip" href="#main">Skip to content</a>
-  <header><div class="wrap nav"><a class="brand" href="#top"><span>KJ</span>Kartik Joshi</a><button class="menu" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="nav-links">Menu</button><nav class="links" id="nav-links" aria-label="Main navigation"><a href="#work">Work</a><a href="#experience">Experience</a><a href="#expertise">Expertise</a><a href="#education">Education</a><a class="nav-cta" href="#contact">Let's connect ↗</a></nav></div></header>
-  <main id="main">
-    <div id="top" class="hero"><div class="wrap hero-grid"><div><div class="eyebrow">Ottawa, Ontario · Finance & digital work</div><h1>Clear thinking.<br><em>Useful work.</em></h1><p class="hero-lead">I’m Kartik Joshi, a finance and banking operations professional who brings care to complex transactions, client service, and practical digital tools.</p><div class="actions"><a class="button primary" href="#work">Explore selected work <span aria-hidden="true">↗</span></a><a class="button secondary" href="mailto:kartikjoshi0999@gmail.com">Get in touch <span aria-hidden="true">↗</span></a></div></div><aside class="hero-card"><div class="eyebrow">What I bring</div><p>Institutional banking discipline. Hands-on problem solving. A builder’s curiosity.</p><small>Banking · Reconciliation · Reporting · Digital tools</small></aside></div></div>
-    <div class="wrap"><div class="proof"><div><strong>Canadian banking</strong><span>Client service and compliance at BMO</span></div><div><strong>Global operations</strong><span>Payments and analysis at Deutsche Bank</span></div><div><strong>Independent projects</strong><span>Excel, websites, and app prototypes</span></div></div></div>
-    <section id="work" class="section"><div class="wrap"><div class="section-head"><div><div class="eyebrow">01 / Selected work</div><h2>Tools built to make finance easier to explore.</h2></div><p class="section-intro">Public prototypes and simulations. These are portfolio demonstrations, not financial advice or production compliance systems.</p></div><div class="project-grid">
-      <article class="project"><div class="project-top"><span class="project-num">FEATURED / 01</span><span class="status">Public demo</span></div><h3>FinPulse</h3><p>A finance dashboard exploring market data, charts, forecasting, and analytical workflows in one interface.</p><a href="https://finpulse-eight.vercel.app/" target="_blank" rel="noopener noreferrer">Explore FinPulse ↗</a></article>
-      <article class="project"><div class="project-top"><span class="project-num">02 / PORTFOLIO</span><span class="status">Public demo</span></div><h3>Portfolio Rebalancer</h3><p>Explore how target allocations and current holdings can be compared to identify portfolio drift.</p><a href="https://portfolio-rebalancer-beta.vercel.app/" target="_blank" rel="noopener noreferrer">Open project ↗</a></article>
-      <article class="project"><div class="project-top"><span class="project-num">03 / OPERATIONS</span><span class="status">Public demo</span></div><h3>AML Transaction Monitor</h3><p>A demonstration interface for reviewing transactions and exploring rule-based risk flags.</p><a href="https://aml-transaction-monitor.vercel.app/" target="_blank" rel="noopener noreferrer">Open project ↗</a></article>
-      <article class="project"><div class="project-top"><span class="project-num">04 / PLANNING</span><span class="status">Public demo</span></div><h3>FP&A Budget Simulator</h3><p>Model budgets and compare scenarios through an approachable planning interface.</p><a href="https://fpa-budget-simulator.vercel.app/" target="_blank" rel="noopener noreferrer">Open project ↗</a></article>
-      <article class="project"><div class="project-top"><span class="project-num">05 / CREDIT</span><span class="status">Public demo</span></div><h3>Credit Risk Analyzer</h3><p>Explore financial inputs and structured credit assessment concepts in a prototype.</p><a href="https://credit-risk-analyzer-my8q.vercel.app/" target="_blank" rel="noopener noreferrer">Open project ↗</a></article>
-    </div></div></section>
-    <section id="experience" class="section experience"><div class="wrap"><div class="section-head"><div><div class="eyebrow">02 / Experience</div><h2>Built on accuracy, service, and follow-through.</h2></div><p class="section-intro">A selected timeline of professional and independent work in Canada and India.</p></div><div class="timeline">
-      <article class="role"><time>2026 – Present</time><div><h3>Freelance Excel, Website & App Developer</h3><div class="company">Independent projects</div><p>Build reporting templates, dashboards, lightweight web tools, and AI-assisted workflows; review outputs and document deliverables.</p></div><div class="place">Ontario, Canada</div></article>
-      <article class="role"><time>2024 – 2026</time><div><h3>Personal Banker & Personal Banking Associate</h3><div class="company">BMO</div><p>Supported account openings, everyday banking, client needs discussions, and issue resolution while applying documentation, suitability, and KYC/KYP requirements.</p></div><div class="place">Ontario, Canada</div></article>
-      <article class="role"><time>2020 – 2022</time><div><h3>Payment Processing Analyst & Financial Analyst</h3><div class="company">Deutsche Bank</div><p>Processed cross-border payments, investigated exceptions and trade breaks, reconciled discrepancies, and supported operational controls and audit documentation.</p></div><div class="place">Jaipur, India</div></article>
-      <article class="role"><time>2019 – 2020</time><div><h3>Account Executive, AP/AR</h3><div class="company">Lenskart</div><p>Maintained ledgers, processed invoices, prepared aging reports, and resolved payment and reconciliation discrepancies.</p></div><div class="place">Faridabad, India</div></article>
-      <article class="role"><time>2016 – 2021</time><div><h3>Accounts & Bookkeeping Executive</h3><div class="company">Rakesh Ram Dayal Sharma & Co.</div><p>Supported client ledgers, journal entries, AP/AR, bank reconciliations, and trial balance working papers.</p></div><div class="place">Jaipur, India</div></article>
-    </div><p class="note">Additional Canadian customer service experience: Virgin Plus, Super 8 by Wyndham, and OSL Retail Services.</p></div></section>
-    <section id="expertise" class="section"><div class="wrap"><div class="section-head"><div><div class="eyebrow">03 / Expertise</div><h2>A practical mix of finance, service, and technology.</h2></div></div><div class="capabilities">
-      <div class="cap"><div class="icon">01</div><h3>Banking & compliance</h3><p>Client documentation, KYC/KYP, suitability, registered accounts, transaction controls, and issue escalation.</p></div>
-      <div class="cap"><div class="icon">02</div><h3>Finance operations</h3><p>AP/AR, SWIFT payments, reconciliations, aging reports, payment exceptions, and month-end support.</p></div>
-      <div class="cap"><div class="icon">03</div><h3>Reporting & tools</h3><p>Excel formulas, VBA/macros, pivot tables, validation, dashboards, Power BI, and working knowledge of SAP ERP.</p></div>
-      <div class="cap"><div class="icon">04</div><h3>Client experience</h3><p>Clear communication, service recovery, case documentation, and coordination across teams and priorities.</p></div>
-      <div class="cap"><div class="icon">05</div><h3>Digital building</h3><p>Lightweight websites and app prototypes, AI-assisted development, workflow automation, and hands-on review.</p></div>
-      <div class="cap"><div class="icon">06</div><h3>Business context</h3><p>Finance and marketing education with graduate studies in project and supply chain management.</p></div>
-    </div></div></section>
-    <section id="education" class="section education"><div class="wrap"><div class="section-head"><div><div class="eyebrow">04 / Education & credentials</div><h2>Grounded in business. Always learning.</h2></div></div><div class="edu-grid">
-      <div class="edu"><small>Graduate certificate · 2023</small><h3>Project Management</h3><p>St. Lawrence College, Ontario</p></div>
-      <div class="edu"><small>Graduate certificate · 2022–2023</small><h3>Supply Chain Management</h3><p>St. Lawrence College, Ontario</p></div>
-      <div class="edu"><small>Master’s degree · 2017–2019</small><h3>MBA, Finance & Marketing</h3><p>R. A. Podar Institute of Management, India</p></div>
-      <div class="edu"><small>Bachelor’s degree · 2014–2017</small><h3>BBA, Finance</h3><p>S.S. Jain Subodh P.G. College, India</p></div>
-    </div><div class="certs"><strong>Selected credentials</strong>Canadian Investment Funds Course (CIFC) · Financial Planning & Analysis Professional (FPAP) · IBM RAG and Agentic AI Specialization · Google Cloud Digital Leader Training Professional Certificate</div></div></section>
-    <section id="contact" class="contact"><div class="wrap contact-grid"><div><div class="eyebrow">05 / Contact</div><h2>Let’s make the next thing useful.</h2><p>Open to conversations about finance operations, banking, reporting, customer experience, and thoughtful digital projects.</p></div><a class="button primary" href="mailto:kartikjoshi0999@gmail.com">Email Kartik ↗</a></div></section>
-  </main>
-  <footer><div class="wrap foot"><span>© <span id="year">2026</span> Kartik Joshi · Ottawa, Ontario</span><span><a href="https://www.linkedin.com/in/kartikjoshi09" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a><a href="https://github.com/kartikjoshi0999-ops" target="_blank" rel="noopener noreferrer">GitHub ↗</a></span></div></footer>
-  <script>
-    const menu=document.querySelector('.menu'),links=document.querySelector('.links');
-    menu.addEventListener('click',()=>{const open=links.classList.toggle('open');menu.setAttribute('aria-expanded',String(open));menu.setAttribute('aria-label',open?'Close menu':'Open menu')});
-    links.addEventListener('click',e=>{if(e.target.closest('a')){links.classList.remove('open');menu.setAttribute('aria-expanded','false');menu.setAttribute('aria-label','Open menu')}});
-    document.getElementById('year').textContent=new Date().getFullYear();
-  </script>
+<header><nav class="wrap" aria-label="Main">
+<a class="name" href="#top">Kartik Joshi</a>
+<ul><li><a href="#work">Work</a></li><li><a href="#experience">Experience</a></li><li><a href="#skills">Skills</a></li><li><a href="#credentials">Credentials</a></li><li><a href="#contact">Contact</a></li></ul>
+</nav></header>
+
+<main id="top">
+<div class="dark">
+<div class="wrap hero">
+<div>
+<h1>Finance that reconciles. Tools that do the repetitive part.</h1>
+<p class="lede">I'm Kartik, a finance professional in Ottawa with banking experience at BMO and Deutsche Bank. I build finance apps and automations with AI tools, test them, and send anything uncertain to a person.</p>
+<div class="btns"><a class="btn" href="#work">See my work</a><a class="btn ghost" href="#contact">Get in touch</a></div>
+</div>
+<div class="matcher">
+<h3>Try the matching rule</h3>
+<p>Only exact, unambiguous payments post. The rest wait for review. Sample data.</p>
+<div class="row" data-s="ok" data-m="Posted to invoice INV-1041"><span>Payment from Maple Dental</span><span>$1,240.00</span><span class="status">Not yet checked</span></div>
+<div class="row" data-s="hold" data-m="Held: $40.00 short of invoice INV-1042"><span>Payment from Rideau Movers</span><span>$860.00</span><span class="status">Not yet checked</span></div>
+<div class="row" data-s="hold" data-m="Held: two open invoices for this amount"><span>Payment from Kanata Print Co.</span><span>$515.00</span><span class="status">Not yet checked</span></div>
+<div class="row" data-s="ok" data-m="Posted to invoice INV-1047"><span>Payment from Glebe Studio</span><span>$2,075.50</span><span class="status">Not yet checked</span></div>
+<button type="button" id="run">Run the match</button>
+</div>
+</div>
+<div class="record"><ul class="wrap"><li>FMVA®</li><li>CBCA®</li><li>FPAP™</li><li>MBA, Finance and Marketing</li><li>Canadian Investment Funds Course</li></ul></div>
+</div>
+
+<section><div class="wrap about">
+<h2>About</h2>
+<div>
+<p class="big">My background is bookkeeping, payables and receivables, bank reconciliation, payment exceptions and Canadian retail banking.</p>
+<p>I like finding why two numbers disagree, writing down the control that prevents it, and building a small tool for the steps that repeat. I'm open to finance, FP&amp;A, accounting, banking operations and AI-in-finance roles.</p>
+</div>
+</div></section>
+
+<section class="dark" id="work"><div class="wrap">
+<div class="head"><h2>Finance apps you can open</h2><p>Five working projects I built and deployed. They are personal projects, not tools used by my employers.</p></div>
+<ul class="apps">
+<li><h3>FinPulse</h3><p>Forecasting and scenario planning for FP&amp;A, with DCF valuation, Monte Carlo simulation and AI question answering.</p><div class="links"><a href="https://finpulse-eight.vercel.app">Open app</a><a href="https://github.com/kartikjoshi0999-ops/finpulse">Code</a></div></li>
+<li><h3>Portfolio Rebalancer</h3><p>Compares holdings with target weights, shows the drift and suggests the trades that close it.</p><div class="links"><a href="https://portfolio-rebalancer-beta.vercel.app">Open app</a><a href="https://github.com/kartikjoshi0999-ops/portfolio-rebalancer">Code</a></div></li>
+<li><h3>AML Transaction Monitor</h3><p>Flags suspicious transactions with rule-based risk scoring and keeps review notes.</p><div class="links"><a href="https://aml-transaction-monitor.vercel.app">Open app</a><a href="https://github.com/kartikjoshi0999-ops/AML-Transaction-Monitor">Code</a></div></li>
+<li><h3>FP&amp;A Budget Simulator</h3><p>Department budgets, actual against budget variance, and what-if scenarios.</p><div class="links"><a href="https://fpa-budget-simulator.vercel.app">Open app</a><a href="https://github.com/kartikjoshi0999-ops/fpa-budget-simulator">Code</a></div></li>
+<li><h3>Credit Risk Analyzer</h3><p>Reviews a borrower's income and debts, estimates default risk and drafts a credit summary.</p><div class="links"><a href="https://credit-risk-analyzer-my8q.vercel.app">Open app</a><a href="https://github.com/kartikjoshi0999-ops/credit-risk-analyzer">Code</a></div></li>
+</ul>
+<div class="autos">
+<div><h3>Payment-to-invoice matching</h3><p>An n8n demo on synthetic data. It posts exact matches and queues the rest with a reason.</p></div>
+<div><h3>Daily listing monitor</h3><p>An n8n workflow that collects a public page, removes duplicates, saves a CSV and emails a digest.</p></div>
+<div><h3>Outreach duplicate guard</h3><p>A Python check of the contact log so nobody is approached twice.</p></div>
+</div>
+</div></section>
+
+<section id="experience"><div class="wrap">
+<div class="head"><h2>Experience</h2><p>Banking, payments and accounting work in Canada and India.</p></div>
+<article class="job"><p class="when">Feb 2026 to present</p><div><h3>Freelance Excel, website and app developer</h3><p class="org">Independent projects, Ontario</p><p>Clean and standardize Excel data, build dashboard and reporting templates with formulas, validation and VBA, and review all AI-assisted work before use.</p></div></article>
+<article class="job"><p class="when">Sep 2024 to Feb 2026</p><div><h3>Personal Banker</h3><p class="org">BMO, Ontario</p><p>Held needs-based client conversations, opened accounts, supported deposits and transfers, and kept confidential records to privacy and compliance standards.</p></div></article>
+<article class="job"><p class="when">Feb 2024 to Sep 2024</p><div><h3>Personal Banking Associate</h3><p class="org">BMO, Ontario</p><p>Processed daily transactions and account documentation, and resolved or escalated discrepancies.</p></div></article>
+<article class="job"><p class="when">Jul 2021 to Jul 2022</p><div><h3>Payment Processing Analyst</h3><p class="org">Deutsche Bank, Jaipur</p><p>Executed time-critical payments, including cross-border SWIFT payments, within cut-offs, and investigated exceptions.</p></div></article>
+<article class="job"><p class="when">Nov 2020 to Jun 2021</p><div><h3>Financial Analyst</h3><p class="org">Deutsche Bank, Jaipur</p><p>Managed confirmation requests, investigated data breaks, reconciled discrepancies and supported auditors.</p></div></article>
+<article class="job"><p class="when">Dec 2019 to Mar 2020</p><div><h3>Accounts Executive, AP and AR</h3><p class="org">Lenskart.com, Faridabad</p><p>Invoice processing, three-way matching, B2B collections, and vendor, bank and payment-gateway reconciliations.</p></div></article>
+<article class="job"><p class="when">Apr 2016 to Dec 2021</p><div><h3>Accounts and Bookkeeping Executive</h3><p class="org">Rakesh Ram Dayal Sharma &amp; Co., Jaipur</p><p>Ran general ledger, journal entries, AP and AR, bank reconciliations and year-end working papers for multiple clients.</p></div></article>
+<details><summary>Internship and other roles</summary><ul>
+<li><span>Summer Intern, Accounts (SAP), National Engineering Industries (NBC)</span><span class="when">Jul to Sep 2018</span></li>
+<li><span>Front Desk Concierge, Super 8 by Wyndham, part-time</span><span class="when">May 2024 to Jan 2025</span></li>
+<li><span>Customer Service Representative, Virgin Plus, part-time</span><span class="when">Jul to Nov 2023</span></li>
+<li><span>Electronics and Photo Centre Associate, OSL Retail Services, part-time</span><span class="when">Oct 2022 to Jul 2023</span></li>
+</ul></details>
+</div></section>
+
+<section class="white" id="skills"><div class="wrap">
+<div class="head"><h2>Skills</h2><p>What I use to do the work.</p></div>
+<div class="cols">
+<div><h3>Finance and accounting</h3><ul><li>Account and bank reconciliation</li><li>Accounts payable and receivable</li><li>Financial modeling and DCF</li><li>FP&amp;A, forecasting and variance</li><li>Credit analysis</li><li>AML and KYC</li><li>Payment operations</li></ul></div>
+<div><h3>AI and automation</h3><ul><li>n8n workflows</li><li>AI coding tools, including Claude Code</li><li>Claude, ChatGPT, Gemini, Copilot</li><li>Prompt design</li><li>RAG and agentic AI (IBM)</li><li>Human review of AI output</li></ul></div>
+<div><h3>Tools</h3><ul><li>Excel: VBA, pivot tables, validation</li><li>SAP ERP</li><li>Power BI and dashboards</li><li>CRM systems</li><li>Python</li><li>React, GitHub, Vercel</li><li>Microsoft Office</li></ul></div>
+</div>
+</div></section>
+
+<section id="credentials"><div class="wrap">
+<div class="head"><h2>Education and certifications</h2><p>Degree equivalencies are from my World Education Services assessment, June 2023.</p></div>
+<div class="degrees">
+<div class="degree"><h3>MBA</h3><p>Finance and Marketing<br>R. A. Podar Institute of Management, Jaipur, 2017 to 2019</p><p class="wes">WES: Canadian Master's degree equivalent</p></div>
+<div class="degree"><h3>BBA</h3><p>Finance and Marketing<br>S.S. Jain Subodh P.G. College, University of Rajasthan, 2014 to 2017</p><p class="wes">WES: Canadian four-year Bachelor's degree equivalent</p></div>
+</div>
+<p><strong>Graduate certificates, St. Lawrence College:</strong> Project Management (2023) and Supply Chain Management (2022 to 2023).</p>
+<div class="certs">
+<div class="cert"><strong>FMVA®</strong>Financial Modeling and Valuation Analyst, Corporate Finance Institute</div>
+<div class="cert"><strong>CBCA®</strong>Commercial Banking and Credit Analyst, Corporate Finance Institute</div>
+<div class="cert"><strong>FPAP™</strong>Financial Planning and Analysis Professional, Corporate Finance Institute</div>
+</div>
+<details><summary>More certifications and courses</summary><ul>
+<li>Canadian Investment Funds Course, IFSE</li><li>IBM RAG and Agentic AI</li><li>Google AI Essentials and Use AI Responsibly</li><li>Google Cloud Digital Leader training</li><li>Introduction to Financial Modeling, University of Pennsylvania</li><li>Fundamentals of Finance and Personal Finance Essentials, McGill University</li><li>Introduction to Capital Markets, Udemy</li><li>Microsoft Copilot prompt writing, LinkedIn Learning</li><li>PMI courses in Agile, project management, AI and customer experience</li>
+</ul></details>
+</div></section>
+</main>
+
+<footer class="dark" id="contact"><div class="wrap">
+<h2>Hiring for finance or operations?</h2>
+<a class="mail" href="mailto:kartikjoshi0999@gmail.com">kartikjoshi0999@gmail.com</a>
+<div class="btns"><a class="btn" href="https://www.linkedin.com/in/kartikjoshi09">LinkedIn</a><a class="btn ghost" href="https://github.com/kartikjoshi0999-ops">GitHub</a></div>
+<div class="fine"><span>Ottawa, Ontario. English, Hindi, Punjabi, Gujarati.</span><span>References available on request.</span><span>© 2026 Kartik Joshi</span></div>
+</div></footer>
+<script>
+document.getElementById('run').addEventListener('click',function(){
+  var rows=[].slice.call(document.querySelectorAll('.row')),done=this.dataset.done,btn=this,
+      step=matchMedia('(prefers-reduced-motion: reduce)').matches?0:350;
+  if(done){rows.forEach(function(r){r.className='row';r.querySelector('.status').textContent='Not yet checked'});delete btn.dataset.done;btn.textContent='Run the match';return}
+  btn.disabled=true;
+  rows.forEach(function(r,i){setTimeout(function(){r.classList.add(r.dataset.s);r.querySelector('.status').textContent=r.dataset.m;
+    if(i===rows.length-1){btn.disabled=false;btn.dataset.done=1;btn.textContent='Reset'}},step*i)});
+});
+</script>
 </body>
 </html>
